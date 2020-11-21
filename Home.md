@@ -6,15 +6,15 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 ![Mission flight numbers](https://i.imgur.com/hsQRIjf.png)
 
 * Mission ending in a 0 = The initial test flight to the airport can be done once
-* Mission ending in a 1 = Flight service for 4-8 passengers depends on completion of mission 1.  Can be run multiple times
-* Mission ending in a 2 = Flight service for 8-12 passengers depends on completion of mission 2.  Can be run multiple times
-* Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 3.  Can be run multiple times
+* Mission ending in a 1 = Flight service for 4-8 passengers depends on completion of mission 0.  Can be run multiple times
+* Mission ending in a 2 = Flight service for 8-12 passengers depends on completion of mission 1.  Can be run multiple times
+* Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 2.  Can be run multiple times
 
-The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then the next mission to the right will become available and the next "0" mission on the next row.  
+The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then the next mission to the right will become available and the next "0" mission on the next row will also become available.  
 
-New Bases are ordered by their distance to the KSC except for Top Secret Area 15 which is the last group of missions to be made available. 
+New Bases are ordered by their distance to the KSC in Kms except for Top Secret Area 15 which is the last group of missions to be made available. 
 
-Missions ending with a flight number ending in 3 also require that the Mk3 Passenger Module be unlocked in the tech tree before they become active.
+Missions with a flight number ending in 3 also require that the **Mk3 Passenger Module** be unlocked in the tech tree before they become active.
 
 All missions originate at the KSC and return there. If your plane does not have the fuel capacity for the complete flight, you can stop at any other base along the way and use the refueling capabilities there before continuing your flight. 
 
