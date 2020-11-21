@@ -12,6 +12,13 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 
 The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then the next mission to the right will become available and the next "0" mission on the next row.  
 
-New Bases are ordered by their distance to the KSC. with the exception of Top Secret Area 15 which is the last group of missions to be made available. 
+New Bases are ordered by their distance to the KSC except for Top Secret Area 15 which is the last group of missions to be made available. 
 
-Missions ending with a flight number ending in 3 also require that the Mk3 Passenger Module be unlocked in the tech tree before they become active. 
+Missions ending with a flight number ending in 3 also require that the Mk3 Passenger Module be unlocked in the tech tree before they become active.
+
+All missions originate at the KSC and return there. If your plane does not have the fuel capacity for the complete flight, you can stop at any other base along the way and use the refueling capabilities there before continuing your flight. 
+
+The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets/Maps directory can help plotting out your course
+
+<a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
+ 
