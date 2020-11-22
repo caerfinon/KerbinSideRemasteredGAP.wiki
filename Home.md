@@ -16,6 +16,14 @@ New Bases are ordered by their distance to the KSC in Kms except for Top Secret 
 
 Missions with a flight number ending in 3 also require that the **Mk3 Passenger Module** be unlocked in the tech tree before they become active.
 
+### Rewards
+
+Missions are rewarded on the number of passengers flown and on the distance between the KSC and the destination base. 
+The value of the multiplier for passengers is decreased slightly and the total number of passengers possible increase.
+The penalties for a failed mission are based on the number of passengers as well, but the reputation penalty is steep. Plane crashes do not generally inspire the confidence of the public in the airline.   
+
+### Flight Planning
+
 All missions originate at the KSC and return there. If your plane does not have the fuel capacity for the complete flight, you can stop at any other base along the way and use the refueling capabilities there before continuing your flight. 
 
 The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets/Maps directory can help plotting out your course
