@@ -1,4 +1,4 @@
-# Welcome to the KerbinSideRemasteredGAP wiki! Current: v1.1.0
+# Welcome to the KerbinSideRemasteredGAP wiki! 
 
 ![TKA Logo](https://i.imgur.com/BlC0tp0.png) **Trans Kerbin Airlines *The sky is no longer the limit***
 
@@ -40,3 +40,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 <a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
  
+Current for: v1.1.0
