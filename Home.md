@@ -1,4 +1,6 @@
-# Welcome to the KerbinSideRemasteredGAP wiki!
+# Welcome to the KerbinSideRemasteredGAP wiki! Current: v1.1.0
+
+![TKA Logo](https://i.imgur.com/BlC0tp0.png) **Trans Kerbin Airlines *The sky is no longer the limit***
 
 ## Airline Flight Missions
 There are 4 flight missions for each base. Each mission is assigned a flight number illustrated by the chart below
@@ -15,6 +17,14 @@ The first mission offered will be flight 1000. It will only be active after suit
 New Bases are ordered by their distance to the KSC in Kms except for Top Secret Area 15 which is the last group of missions to be made available. 
 
 Missions with a flight number ending in 3 also require that the **Mk3 Passenger Module** be unlocked in the tech tree before they become active.
+
+### Trans Kerbin Airlines Contract Groups
+
+Trans Kerbin Airlines offers two contract groups for the flights
+1. Trans Kerbin Airlines - handles all flights with 2-4, 4-8, or 8-12 passengers
+2. Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
+
+On some systems loading large numbers of kerbals into a craft can cause low FPS issues. If you experience this, you can disable the Trans Kerbin Airlines Prime contract group in the **Contract Configurator** and you will only be offered the smaller passenger sized missions.      
 
 ### Rewards
 
