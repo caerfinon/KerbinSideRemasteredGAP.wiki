@@ -2,7 +2,7 @@
 
 # Missions
 
-The missions are designed that you can start from any open base you choose and you can complete the missions with an aircraft, a boat, or even a submarine if you choose. If you wish to launch ocean going vessels as part of your game play it is advisable to a universal launch point in Kerbal Konstructs at one or all of the Naval Air Stations locations; Kola Island, Sandy Island, Meeda, and Hazard Shallows.
+The missions are designed that you can start from any open base you choose and you can complete the missions with an aircraft, a boat, or even a submarine if you choose. If you wish to launch ocean going vessels as part of your game play it is advisable to add a universal launch point in Kerbal Konstructs at one or all of the Naval Air Stations locations; Kola Island, Sandy Island, Meeda, and Hazard Shallows.
 
 ## Certification Missions 
 There are two Certification missions. Once completed the rest of the Navy missions will become available to you to run.  
@@ -17,5 +17,5 @@ Can start from a runway or a harbour water launch point. You must retrieve the d
 ## Patrol Missions
 A patrol mission can be performed by an aircraft or a surface vessel. The mission begins at a specific base and requires long range travel to the patrol zone. You will have to navigate a number of way-points and then return to base.
 
-## On Station Missions
+## On Station Missions (future enhancement)
 These missions are designed to deploy a naval asset (either a seaplane of a surface vessel) to take up positions at designated coordinates around the globe. These missions can be completed by vessels that are "already" on station if there is sufficient fuel to make the journey. You are free to stop by any base with refueling capabilities before continuing your journey.  Vessels that are on station can also participate in Rescue or Patrol missions that may appear in their vicinity if you choose to do so.  
