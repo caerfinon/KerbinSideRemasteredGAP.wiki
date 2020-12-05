@@ -17,5 +17,5 @@ Can start from a runway or a harbour water launch point. You must retrieve the d
 ## Patrol Missions
 A patrol mission can be performed by an aircraft or a surface vessel. The mission begins at a specific base and requires long range travel to the patrol zone. You will have to navigate a number of way-points and then return to base.
 
-## On Station Missions (future enhancement Issue #10)
+## On Station Missions (future enhancement [Isssue #10](https://github.com/caerfinon/KerbinSideRemasteredGAP/issues/10))
 These missions are designed to deploy a naval asset (either a seaplane of a surface vessel) to take up positions at designated coordinates around the globe. These missions can be completed by vessels that are "already" on station if there is sufficient fuel to make the journey. You are free to stop by any base with refueling capabilities before continuing your journey.  Vessels that are on station can also participate in Rescue or Patrol missions that may appear in their vicinity if you choose to do so.  
