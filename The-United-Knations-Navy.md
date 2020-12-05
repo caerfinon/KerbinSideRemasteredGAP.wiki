@@ -2,7 +2,7 @@
 
 # Missions
 
-The missions are designed that you can start from any open base you choose and you can complete the missions with an aircraft, a boat, or even a submarine if you choose. If you wish to launch ocean going vessels as part of your game play it is advisable to add a universal launch point in Kerbal Konstructs at one or all of the Naval Air Stations locations; Kola Island, Sandy Island, Meeda, and Hazard Shallows.
+The missions are designed that you can start from any open base you choose and you can complete the missions with an aircraft, a boat, or even a submarine. If you wish to launch ocean going vessels as part of your game play it is advisable to add a universal launch point in the harbour area using Kerbal Konstructs at one or all of the Naval Air Stations locations; Kola Island, Sandy Island, Meeda, and Hazard Shallows. None of these changes are required however, as all missions can be launched from KSC and still be completed.
 
 ## Certification Missions 
 There are two Certification missions. Once completed the rest of the Navy missions will become available to you to run.  
