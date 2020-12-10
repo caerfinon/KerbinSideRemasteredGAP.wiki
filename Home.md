@@ -29,9 +29,9 @@ On some systems loading large numbers of kerbals into a craft can cause low FPS 
 
 ### Rewards
 
-Missions are rewarded on the number of passengers flown and on the distance between the KSC and the destination base. 
-The value of the multiplier for passengers is decreased slightly and the total number of passengers possible increase.
-The penalties for a failed mission are based on the number of passengers as well, but the reputation penalty is steep. Plane crashes do not generally inspire the confidence of the public in the airline.   
+Missions are rewarded with a base reward value for the flight, with additions for the distance flown and the number of passengers flown. 
+
+The penalties for failed mission a are a little larger that the completion reward, but the reputation penalty is based on the number of passengers carried, and can be quite steep. Plane crashes do not generally inspire the confidence of the public in the airline.   
 
 ### Flight Planning
 
@@ -41,4 +41,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 <a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
  
-Current for: v1.1.0
+Current for: v1.1.2
