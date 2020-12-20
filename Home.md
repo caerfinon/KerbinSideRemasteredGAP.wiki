@@ -27,6 +27,10 @@ Trans Kerbin Airlines offers three contract groups for the flights
 
 On some systems loading large numbers of kerbals into a craft can cause low FPS issues. If you experience this, you can disable the Trans Kerbin Airlines Prime contract group in the **Contract Configurator** and you will only be offered the smaller passenger sized missions.      
 
+### Multi-Site Flights
+
+Version 1.1.3 introduces flight contracts to multiple airports based around a central hub airport. Central hubs are defined as airports with two or more runways. Contracts start at the KSC fly to the central hub and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. 
+
 ### Rewards
 
 Missions are rewarded with a base reward value for the flight, with additions for the distance flown and the number of passengers flown. 
