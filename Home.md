@@ -33,6 +33,10 @@ Missions are rewarded with a base reward value for the flight, with additions fo
 
 The penalties for failed mission a are a little larger that the completion reward, but the reputation penalty is based on the number of passengers carried, and can be quite steep. Plane crashes do not generally inspire the confidence of the public in the airline.   
 
+### Contract Failure
+
+Previous to version 1.1.3 when a contract failed due to damage to the aircraft or death of one of the tourists, any surviving tourists were returned to the Astronaut Complex on recovery. There they would stay without anything to do unless the player purposely built a large craft loaded them all up and flew them into a mountain at high speed. This seemed unacceptable some how, so now on contract failure the aircraft and all passengers are lost. If you do not want this behaviour to cause the loss of crew members, ensure your revert settings are enabled and you will be able to attempt the mission again.   
+
 ### Flight Planning
 
 All missions originate at the KSC and return there. If your plane does not have the fuel capacity for the complete flight, you can stop at any other base along the way and use the refueling capabilities there before continuing your flight. 
