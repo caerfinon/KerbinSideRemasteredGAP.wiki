@@ -6,6 +6,8 @@
 
 The Kerbin Side Hinterland Tours missions are designed for small aircraft flights throughout the hinterland regions of Kerbin. 
 
+All mission are part of the contract group "Kerbin Side Hinterland Tours" and you can disable these missions in **Contract Configurator** settings if you do not want them to appear. 
+
 ## Hinterland Adventure Tour
 
 This mission is designed for a small seaplane to take 2-3 tourists on a trip to one of the smaller bodies of water on Kerbin. There are currently four destination districts defined;
