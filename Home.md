@@ -13,7 +13,7 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 * Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 0.  Can be run multiple times
 (This will be active in upcoming version 1.1.5)
 
-The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then the next mission to the right will become available and the next "0" mission on the next row will also become available.  
+The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then all the missions for the base will become available and the next "0" mission on the next row will also become available. This cycle will continue until all 22 mission "0" flights are completed.    
 
 New Bases are ordered by their distance to the KSC in Kms except for Top Secret Area 15 which is the last group of missions to be made available. 
 
