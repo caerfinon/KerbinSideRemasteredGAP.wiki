@@ -4,6 +4,7 @@
 
 # Missions
 
+(available in upcoming release v1.1.5)
 The Kerbin Side Hinterland Tours missions are designed for small aircraft flights throughout the hinterland regions of Kerbin. 
 
 All mission are part of the contract group "Kerbin Side Hinterland Tours" and you can disable these missions in **Contract Configurator** settings if you do not want them to appear. 
