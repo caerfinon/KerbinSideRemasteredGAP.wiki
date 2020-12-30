@@ -22,7 +22,6 @@ This mission is designed for a small seaplane to take 2-3 tourists on a trip to 
 _(Lake district geogrphic names from [Nation States - Kerbin](https://www.nationstates.net/region=kerbin)_
 
 ### Mission Requirements
-* You must have flown the base opening missions to Uberdam and South Lake bases
 * You must have passed the Navy Certification 2 mission for seaplane patrols
 * The vessel you fly on this mission with must have wings
 
