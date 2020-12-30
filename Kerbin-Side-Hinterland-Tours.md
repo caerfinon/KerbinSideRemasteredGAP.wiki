@@ -7,7 +7,9 @@
 (available in upcoming release v1.1.5)
 The Kerbin Side Hinterland Tours missions are designed for small aircraft flights throughout the hinterland regions of Kerbin. 
 
-All mission are part of the contract group "Kerbin Side Hinterland Tours" and you can disable these missions in **Contract Configurator** settings if you do not want them to appear. 
+All mission are part of the contract group "Kerbin Side Hinterland Tours" and you can disable these missions in **Contract Configurator** settings if you do not want them to appear.
+
+You do not need to "Open" nearby bases as a launch point in **Kerbal Konstructs**, but it is recommended as it makes flying theses missions easier. If you don't, not to worry as these missions can start and end at any airport.
 
 ## Hinterland Adventure Tour
 
@@ -19,15 +21,22 @@ This mission is designed for a small seaplane to take 2-3 tourists on a trip to 
 
 ![](https://i.imgur.com/dIYzHfK.png)
 
-_(Lake district geogrphic names from [Nation States - Kerbin](https://www.nationstates.net/region=kerbin)_
+_(Lake district geographic names from [Nation States - Kerbin](https://www.nationstates.net/region=kerbin)_
 
 ### Mission Requirements
 * You must have passed the Navy Certification 2 mission for seaplane patrols
 * The vessel you fly on this mission with must have wings
 
-You do not need to "Open" the bases as a launch point in **Kerbal Konstructs**, but it is recommended as it makes flying theses missions easier. If you don't, not to worry as these missions can start and end at any airport.
+The mission requires that you land and stop near the Tour Destination maker, this means a water landing.
 
-The mission requires that you land and stop near the Tour Destination maker, this means a water landing
+## Remote Hinterland Bush Plane Adventure
+
+This mission is designed for a small plane that is equally capable of landing on water as on land. Take 2-3 tourists on a trip to some of the rarest and most unique locations on Kerbin. The locations could be anywhere on the planet. 
+
+### Mission Requirements
+* You must have completed the Hinterland Adventure Tour mission 
+* The vessel you fly on this mission with must have wings
+
 
    
 
