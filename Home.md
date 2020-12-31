@@ -11,7 +11,6 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 * Mission ending in a 1 = Flight service for 4-8 passengers depends on completion of mission 0.  Can be run multiple times
 * Mission ending in a 2 = Flight service for 8-12 passengers depends on completion of mission 0.  Can be run multiple times
 * Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 0.  Can be run multiple times
-(This will be active in upcoming version 1.1.5)
 
 The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then all the missions for the base will become available and the next "0" mission on the next row will also become available. This cycle will continue until all 22 mission "0" flights are completed.    
 
@@ -50,4 +49,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 <a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
  
-Current for: v1.1.5 (as yet not published)
+Current for: v1.1.5
