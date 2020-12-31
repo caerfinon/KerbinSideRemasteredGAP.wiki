@@ -4,7 +4,6 @@
 
 # Missions
 
-(available in upcoming release v1.1.5)
 The Kerbin Side Hinterland Tours missions are designed for small aircraft flights throughout the hinterland regions of Kerbin. 
 
 All mission are part of the contract group "Kerbin Side Hinterland Tours" and you can disable these missions in **Contract Configurator** settings if you do not want them to appear.
@@ -37,6 +36,4 @@ This mission is designed for a small plane that is equally capable of landing on
 * You must have completed the Hinterland Adventure Tour mission 
 * The vessel you fly on this mission with must have wings
 
-
-   
-
+Current for: v1.1.5
