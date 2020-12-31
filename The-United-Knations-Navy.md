@@ -17,3 +17,5 @@ Can start from a runway or a harbour water launch point. You must retrieve the d
 ## Patrol Missions
 A patrol mission can be performed by an aircraft or a surface vessel. The mission begins at a specific base and requires long range travel to the patrol zone. You will have to navigate a number of way-points and then return to base.
 * As of version 1.1.4 patrol missions have an optional seaplane checkpoint added and financial incentive to return to the base's harbour to encourage seaplane or surface vessel use.
+
+Current for: v1.1.5
