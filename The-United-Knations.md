@@ -1,0 +1,33 @@
+# The United Knations
+![](https://i.imgur.com/5FTEBRq.png) _**The UK - Our world togther**_
+
+## Missions
+
+(These missions will be available in the next release v1.2.0 ) 
+
+### VIK Transport Mission
+From time to time the UK requests a charter flight to move VIKs (Very Important Kerbals) from locations around Kerbin to key facilities to conduct important official business. 
+* The charter begins at the KSC runway and you will need to fly to an airport and pick up the VIK at the terminal. Your aircraft will need to have the facilities that allow a Kerbal on the ground to board it as this is not an automatic passenger load. 
+* You will then need to fly the VIK to the destination airport.
+* To end the contract you need to recover only the VIK at the destination. This can be done by EVA if you want to fly your aircraft to another base to take advantage of a better recovery percentage for the aircraft's parts. Or you could just recover the entire aircraft if you like.
+* The contract will fail if you inadvertently kill the VIK or a member of your crew. If your aircraft is damaged and can no longer fly but by some miracle crew and passengers survive, well then now you have a whole new rescue and recovery mission to get the VIK to where she/he needs to get to.   
+
+### Cargo Flight Mission
+The UK maintains many installations kerbinwide and they occasionally need to rush shipments between locations. The concept of "cargo" is abstracted by having 1-4 parts on the aircraft from the payload category. This supports all stock payload parts, and any mods that add additional parts to the payload category. The number of parts is randomly determined and rewards are higher based on the required part count for each contract. 
+* The cargo flight begins at the KSC and you need to fly to where the cargo is located and wait while loading takes place.
+* You then need to fly to the cargo's destination and wait for it to be unloaded. Once done the terms of the contract are completed. You can recover the aircraft or fly to another base and recover there if you choose. 
+* The cargo flight fails if you kill anyone in your crew or damage the aircraft prior to its unloading at the destination airport. The cargo must flow. 
+
+### Disaster Relief Mission
+From time to time, natural or kerbalmade disasters can occur and the UK needs to respond by rushing relief supplies to the area to help kerbals in need. Disasters can be randomly located anywhere on land on Kerbin. The contract requires that you get a container of relief supplies to the disaster area. Relief supplies are abstracted by using the Service Bay (1.25) part. You can deliver the supplies in one of the following ways. 
+1. You can fly an aircraft containing the supplies and land near the disaster site marker
+2. You can fly an aircraft that has a drop probe attached, which has the supplies, on the disaster site. Probes can use parachutes or their own power to land near the disaster site marker 
+3. You can fly an aircraft that contains a detachable ground vehicle rover. The rover can be airlifted to a nearby airport or can be air dropped like a probe. It will then need to be driven to the disaster site marker. 
+
+Once the supplies are landed and stopped near the disaster site marker the contract is completed.
+
+The contract has a deadline of 5 days to complete from time of acceptance.
+
+The reward money for this contract is not much. It's a disaster and the UK funds are needed for recovery work. But the reputation reward is higher, but the damage to your reputation for failing the contract is also very steep. 
+
+Disasters are not a common occurrence so once completed the contract has a 30 day cool-down timer before it will be available again.  
