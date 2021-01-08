@@ -2,7 +2,6 @@
 ![](https://i.imgur.com/5FTEBRq.png) _**The UK - Our world together**_
 
 ## Missions
-(These missions will be available in the next release v1.2.0 )
 
 The UK mission become active after all 22 inspection missions for Trans Kerbin Airlines have been completed
 
