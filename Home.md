@@ -12,11 +12,13 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 * Mission ending in a 2 = Flight service for 8-12 passengers depends on completion of mission 0.  Can be run multiple times
 * Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 0.  Can be run multiple times
 
-The first mission offered will be flight 1000. It will only be active after suitable flight technology is researched. Once this first mission is completed, then all the missions for the base will become available and the next "0" mission on the next row will also become available. This cycle will continue until all 22 mission "0" flights are completed.    
+The first mission offered will be "Let's Start an Airline". It will only be active after suitable flight technology is researched. Once this first mission is completed, then a mission to secure "Landing Rights" at the various airports will be conducted and will continue until all 22 mission "0" flights are completed. Once you have landing rights at an airport all regular service flights will be eligible to begin. 
 
 New Bases are ordered by their distance to the KSC in Kms except for Top Secret Area 15 which is the last group of missions to be made available. 
 
 Missions with a flight number ending in 3 also require that the **Mk3 Passenger Module** be unlocked in the tech tree before they become active.
+
+As of Version 2.0.0, support has been added for the mod KSC Extended. If you have that mod installed then flkight support to the TSC Launch Facility base will begin as the 23rd airport. 
 
 ### Trans Kerbin Airlines Contract Groups
 
@@ -29,7 +31,7 @@ On some systems loading large numbers of kerbals into a craft can cause low FPS 
 
 ### Multi-Site Flights
 
-Version 1.1.3 introduces flight contracts to multiple airports based around a central hub airport. Central hubs are defined as airports with two or more runways. Contracts start at the KSC fly to the central hub and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. 
+Version 2.0.0 introduces flight contracts to multiple airports. Each base is defined with two regional airports that a continuing flight can will travel to. Flight numbers are appended with the letters A or B to indicate which of the two regional airports the flight is going to. Contracts start at the KSC fly to the base and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. Multi-Site flights begin once Landing Rights are secured at both of an airport's regional sites.    
 
 ### Rewards
 
@@ -49,4 +51,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 <a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
  
-Current for: v1.1.5
+Current for: v2.0.0
