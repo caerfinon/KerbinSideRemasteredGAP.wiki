@@ -1,5 +1,3 @@
-# Kerbin Side Hinterland Tours
-
 ![Kerbin Side Hinterland Tours](https://i.imgur.com/NrF0g3S.png)
 
 # Missions
