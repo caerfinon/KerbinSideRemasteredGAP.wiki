@@ -33,6 +33,10 @@ On some systems loading large numbers of kerbals into a craft can cause low FPS 
 
 Version 2.0.0 introduces flight contracts to multiple airports. Each base is defined with two regional airports that a continuing flight can will travel to. Flight numbers are appended with the letters A or B to indicate which of the two regional airports the flight is going to. Contracts start at the KSC fly to the base and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. Multi-Site flights begin once Landing Rights are secured at both of an airport's regional sites.    
 
+## Terminals
+
+Version 2.0.0 introduces the use of terminals in each airport. Now when you land at an airport you must taxi from the runway to the terminal to conduct passenger exchanges. Terminals will show up as a way-point when you are within 19kms of your landing site and the Air Traffic Control dialog will indicate this. You need to move your aircraft to within 50 meters of the terminal and come to a stop in order to conduct a passenger exchange.      
+
 ### Rewards
 
 Missions are rewarded with a base reward value for the flight, with additions for the distance flown and the number of passengers flown. 
