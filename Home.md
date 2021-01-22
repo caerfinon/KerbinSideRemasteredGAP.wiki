@@ -31,7 +31,7 @@ On some systems loading large numbers of kerbals into a craft can cause low FPS 
 
 ### Multi-Site Flights
 
-Version 2.0.0 changes flight contracts to multiple airports. Each base is defined with two regional airports that a continuing flight can will travel to. Flight numbers are appended with the letters A or B to indicate which of the two regional airports the flight is going to. Contracts start at the KSC fly to the base and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. Multi-Site flights begin once Landing Rights are secured at both of an airport's regional sites.    
+Version 2.0.0 changes flight contracts to multiple airports. Each base is defined with two regional airports that a continuing flight can travel to. Flight numbers are appended with the letters A or B to indicate which of the two regional airports the flight is going to. Contracts start at the KSC fly to the base and then to one of the connecting regional airports and a return to the KSC. These Flight contracts are offered by Trans Kerbin Airlines, and Trans Kerbin Airlines Prime groups. Multi-Site flights begin once Landing Rights are secured at both of an airport's regional sites.    
 
 ## Terminals
 
