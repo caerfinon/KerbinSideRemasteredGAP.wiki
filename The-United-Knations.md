@@ -37,3 +37,6 @@ The contract has a deadline of 5 days to complete from time of acceptance.
 The reward money for this contract is not much. It's a disaster and the UK funds are needed for recovery work. But the reputation reward is higher, but the damage to your reputation for failing the contract is also very steep. 
 
 Disasters are not a common occurrence so once completed the contract has a 30 day cool-down timer before it will be available again.  
+
+
+Current for: v2.0.0
