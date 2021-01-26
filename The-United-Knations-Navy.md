@@ -14,6 +14,13 @@ The Second mission is for a patrol seaplane. You will need to fly a patrol cours
 ## Rescue Missions
 Can start from a runway or a harbour water launch point. You must retrieve the downed pilot and return him or her to the Naval Air Station in the mission title. The mission ends when you recover the pilot.
 
+### The Problem of Navy Pilots
+Navy pilots are well behaved if they are successfully rescued. However, if you fail a rescue mission Navy Pilots have a habit of hanging around the Astronaut Complex. You can prevent this behaviour by doing one of the following; 
+* Don't fail the mission. Success is the best reward
+* If you do fail and your game style allows it, revert the mission to launch or SPH and retry. 
+* If you fail and you don't want to revert the mission, the Navy Pilot can be terminated from the Tracking station, or if you prefer a more Kermane route they can be dismissed from the Astronaut Complex.
+* If you say to yourself "Hey! Free Pilot!" that is also an option. No one will judge you.   
+
 ## Patrol Missions
 A patrol mission can be performed by an aircraft or a surface vessel. The mission begins at a specific base and requires long range travel to the patrol zone. You will have to navigate a number of way-points and then return to base.
 * As of version 1.1.4 patrol missions have an optional seaplane checkpoint added and financial incentive to return to the base's harbour to encourage seaplane or surface vessel use.
