@@ -37,5 +37,18 @@ The reward money for this contract is not much. It's a disaster and the UK funds
 
 Disasters are not a common occurrence so once completed the contract has a 30 day cool-down timer before it will be available again.  
 
+### Missing Aircraft
+The UK has lost an aircraft with some very important data that needs to be retrieved. Missing Aircraft missions can occur anywhere on land on Kerbin. This mission requires you to remove a part from the crashed aircraft using either EVA Construction mode, or a mod that allows you to edit parts while on EVA - Such as Kerbal Inventory System (KIS). Once you have the part you need to attach it to your aircraft and return to the KSC.
 
-Current for: v2.0.0
+Recovery strategies:
+1. Land your at the crash site, recover the part, and fly to KSC
+2. You could airlift a ground vehicle to the nearest airport and drive to recover then back to your waiting plane and fly to KSC.
+3. Para-drop and engineer on the crash site to recover and walk to the nearest airport hop on a plane and fly to KSC (a little extreme but can be done).
+4. Pretty much anything that gets the job done.
+
+You can recover the part by any means necessary, but you must return it to the KSC via aircraft with the part physically attached. 
+
+Once the mission is accepted, it must be completed within 5 days or it will fail.    
+ 
+
+Current for: v2.0.2
