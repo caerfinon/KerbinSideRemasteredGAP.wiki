@@ -27,7 +27,7 @@ Trans Kerbin Airlines offers three contract groups for the flights
 2. Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers
 3. Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
 
-On some systems loading large numbers of kerbals into a craft can cause low FPS issues. If you experience this, you can disable the Trans Kerbin Airlines Prime contract group in the **Contract Configurator** and you will only be offered the smaller passenger sized missions.      
+Please note: On some systems loading large numbers of kerbals into a craft can cause low FPS issues. If this occurs avoid accepting the Prime missions with a flight number ending in 3, 3A, or 3B.      
 
 ### Multi-Site Flights
 
