@@ -23,7 +23,10 @@ After collecting all of the missions findings, the KGO scientist needs to be tra
 * After completing a mountaineering mission it will go into cool-down for 30 days before being offered again.     
 
 ### Climbing Pitons
-How to use the Climbing Piton
+**The climbing piton part will be added to the parts inventory only if you have the Kerbal Inventory System (KIS) mod installed**
+
+How to use the Climbing Piton 
+
 1. Ensure you are carrying a climbing piton in your kerbal's personal KIS inventory
 2. When faced with a steep surface that cannot be walked up safely, position your piton from inventory and attach it to the ground while holding down the H key. (You do not need to be an engineer or have a KIS power screwdriver to do this.)
 3. When the piton is secured, use the F key to grab it like an normal ladder and position your kerbal on the piton. 
