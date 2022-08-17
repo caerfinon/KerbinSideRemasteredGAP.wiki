@@ -13,13 +13,13 @@ From time to time the UK requests a charter flight to move VIKs (Very Important 
 * You will then need to fly the VIK to the destination airport.
 * To end the contract you need to recover your vessel with the VIK and the UK Observer at the destination airport.
 * The contract will fail if you inadvertently kill the VIK or a member of your crew. If your aircraft is damaged and can no longer fly but by some miracle crew and passengers survive, well then now you have a whole new rescue and recovery mission to get the VIK to where she/he needs to get to.
-* VIK Transport flights can now originate at any airport and be destined for any airport where landing rights have been achieved.
+* VIK Transport flights can place the VIK at any airport and be destined for any airport where landing rights have been achieved.
 * All VIKs need to be picked up and dropped off at an airport's terminal location   
 
 ### Cargo Flight Mission
 The UK maintains many installations kerbinwide and they occasionally need to rush shipments between locations. The concept of "cargo" is abstracted by having 1-4 parts on the aircraft from the payload category. This supports all stock payload parts, and any mods that add additional parts to the payload category. The number of parts is randomly determined and rewards are higher based on the required part count for each contract. 
 * The cargo flight begins at the KSC after you have loaded the UK observer assigned to this mission. You need to fly to where the cargo is located and wait while loading takes place.
-* You then need to fly to the cargo's destination and wait for it to be unloaded. Once done the terms of the contract are completed. You mustt recover the aircraft and the UK Observer at the destination airport. 
+* You then need to fly to the cargo's destination and wait for it to be unloaded. Once done the terms of the contract are completed. You must recover the aircraft and the UK Observer at the destination airport. 
 * The cargo flight fails if you kill anyone in your crew or damage the aircraft prior to its unloading at the destination airport. The cargo must flow.
 * Cargo flights can now originate at any airport and be destined for any airport where landing rights have been achieved 
 * All cargo need to be picked up and dropped off at an airport's terminal location.  
