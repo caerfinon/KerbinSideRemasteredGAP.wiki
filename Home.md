@@ -10,7 +10,7 @@ There are 4 flight missions for each base. Each mission is assigned a flight num
 * Mission ending in a 0 = The initial test flight to the airport can be done once
 * Mission ending in a 1 = Flight service for 4-8 passengers depends on completion of mission 0.  Can be run multiple times
 * Mission ending in a 2 = Flight service for 8-12 passengers depends on completion of mission 0.  Can be run multiple times
-* Mission ending in a 3 = Flight service for 12-80 passengers depends on completion of mission 0.  Can be run multiple times
+* Mission ending in a 3 = Flight service for 12-16 passengers depends on completion of mission 0.  Aircraft must be make from MK3 parts. Can be run multiple times
 
 The first mission offered will be "Let's Start an Airline". It will only be active after suitable flight technology is researched. Once this first mission is completed, then a mission to secure "Landing Rights" at the various airports will be conducted and will continue until all 22 mission "0" flights are completed. Once you have landing rights at an airport all regular service flights will be eligible to begin. 
 
@@ -24,10 +24,7 @@ As of Version 2.0.0, support has been added for the mod **KSC Extended**. If you
 
 Trans Kerbin Airlines offers three contract groups for the flights
 1. Trans Kerbin Airlines Inspections - handles one time base opening missions
-2. Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers
-3. Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
-
-Please note: On some systems loading large numbers of kerbals into a craft can cause low FPS issues. If this occurs avoid accepting the Prime missions with a flight number ending in 3, 3A, or 3B.      
+2. Trans Kerbin Airlines - handles all flights with 4-8, 8-12, pr 12 -16 passengers    
 
 ### Multi-Site Flights
 
@@ -39,7 +36,7 @@ Version 2.0.0 introduces the use of terminals in each airport. Now when you land
 
 ### Rewards
 
-Missions are rewarded with a base reward value for the flight, with additions for the distance flown and the number of passengers flown. 
+Missions are rewarded with a base reward value for the flight, with additions for the distance flown and the number of passengers flown. Each airport has a popularity multiplier that can increase the value of the rewards for flights flown there.    
 
 The penalties for failed mission a are a little larger that the completion reward, but the reputation penalty is based on the number of passengers carried, and can be quite steep. Plane crashes do not generally inspire the confidence of the public in the airline.   
 
@@ -55,4 +52,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 <a href="url"><img src="https://i.imgur.com/p7C5OBh.jpg" align="center"></a>
  
-Current for: v2.0.0
+Current for: v2.1.1
