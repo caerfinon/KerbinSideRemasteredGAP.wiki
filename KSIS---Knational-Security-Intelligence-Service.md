@@ -29,3 +29,7 @@ Sometimes situations arise that need to be taken care of by the KSIS SpecialOps 
 * The KERPADS will engage at a range of 5000 meters above the terrain but cannot effectively engage targets below 300 meters above the terrain. Missile launch is indicated in the parameter of each engagement zone in the contract details. You have 10 seconds to take evasive actions. If you cannot evade the missile a hit will destroy the aircraft.
 * It's a good idea to scout out the location first to discover where all the KERPADS are located. This may reveal an unprotected route to the objective.
 * The mission fails if the deadline passes, a missile strike succeeds, or the agent is killed in some other way.     
+
+## VIK Transport and Cargo Flight Missions
+
+These missions operate the same way as their United Knations counterrparts, however, they begin at the KSC and End at Top Secret Area 15
