@@ -22,9 +22,11 @@ As of Version 2.0.0, support has been added for the mod **KSC Extended**. If you
 
 ### Trans Kerbin Airlines Contract Groups
 
-Trans Kerbin Airlines offers three contract groups for the flights
+Trans Kerbin Airlines offers two contract groups for the flights
 1. Trans Kerbin Airlines Inspections - handles one time base opening missions
-2. Trans Kerbin Airlines - handles all flights with 4-8, 8-12, pr 12 -16 passengers    
+2. Trans Kerbin Airlines - handles all flights with 4-8, 8-12, pr 12 -16 passengers
+
+Note: As of version 2.1.1 Trans Kerbin Airlines Prime has been discontinued. Players should complete all Prime contracts prior to upgrading to version 2.1.1 or higher.      
 
 ### Multi-Site Flights
 
