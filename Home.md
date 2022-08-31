@@ -52,6 +52,7 @@ All missions originate at the KSC and return there. If your plane does not have 
 
 The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets/Maps directory can help plotting out your course
 
-<a href="url"><img src="https://i.imgur.com/gPbd2Ep.jpg" align="center"></a>
+[<a href="url"><img src="https://i.imgur.com/gPbd2Ep.jpg" align="center"></a>](https://i.imgur.com/gPbd2Ep.jpg)
+(Click map for larger image)
  
 Current for: v2.1.1
