@@ -33,3 +33,5 @@ Sometimes situations arise that need to be taken care of by the KSIS SpecialOps 
 ## VIK Transport and Cargo Flight Missions
 
 These missions operate the same way as their United Knations counterrparts, however, they begin at the KSC and End at Top Secret Area 15
+
+Current as of v2.1.2
