@@ -32,3 +32,5 @@ How to use the Climbing Piton
 3. When the piton is secured, use the F key to grab it like an normal ladder and position your kerbal on the piton. 
 4. You can move the Piton by using the G key to grab it and then the H key to secure it to a new location within 3 meters of your current location. (Your kerbal will move with the piton)
 5. Continue step 4 until you reach a surface area the kerbal can walk on again, then press the space-bar to release the piton and use the G key to grab the piton and return it to your KIS inventory for future use. 
+
+Current as of v2.1.2
