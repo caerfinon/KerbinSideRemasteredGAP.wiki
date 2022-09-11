@@ -25,4 +25,11 @@ Navy pilots are well behaved if they are successfully rescued. However, if you f
 A patrol mission can be performed by an aircraft or a surface vessel. The mission begins at a specific base and requires long range travel to the patrol zone. You will have to navigate a number of way-points and then return to base.
 * As of version 1.1.4 patrol missions have an optional seaplane checkpoint added and financial incentive to return to the base's harbour to encourage seaplane or surface vessel use.
 
-Current for: v2.0.0
+## Transport Missions
+From time to time the Navy enlists civilian aircraft for the transport of 10-16 servicekerbals between bases. The Transport mission is a 4 stage flight. 
+* Stage 1 fly from the KSC with Navy passengers to the Navl HQ ad Meeda Naval Air Station
+* Stage 2 fly from Meeda to one of the other Naval Air Stations selected at random
+* Stage 3 return to Meeda
+* Stage 4 return to the KSC  
+
+Current for: v2.1.2
