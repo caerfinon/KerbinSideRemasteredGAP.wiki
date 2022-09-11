@@ -10,6 +10,8 @@ Starting with v2.1.2 the mod no longer uses Tourists as the main passengers for 
 
 The new Kerbal traits will not show up in the Astronaut Complex and they are either spawned in location or must be loaded on the launch site using the Contract Configurator popup GUI. 
 
+The new traits are used by all agencies in this contract pack
+
 ## Airline Flight Missions
 There are 4 flight missions for each base. Each mission is assigned a flight number illustrated by the chart below
 
