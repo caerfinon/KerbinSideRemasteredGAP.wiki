@@ -34,4 +34,4 @@ This mission is designed for a small plane that is equally capable of landing on
 * You must have completed the Hinterland Adventure Tour mission 
 * The vessel you fly on this mission with must have wings
 
-Current for: v2.0.0
+Current for: v2.1.2
