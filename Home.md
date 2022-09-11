@@ -52,7 +52,7 @@ The penalties for failed mission a are a little larger that the completion rewar
 
 ### Contract Failure
 
-Previous to version 1.1.3 when a contract failed due to damage to the aircraft or death of one of the tourists, any surviving tourists were returned to the Astronaut Complex on recovery. There they would stay without anything to do unless the player purposely built a large craft loaded them all up and flew them into a mountain at high speed. This seemed unacceptable some how, so now on contract failure the aircraft and all passengers are lost. If you do not want this behaviour to cause the loss of crew members, ensure your revert settings are enabled and you will be able to attempt the mission again.   
+With v2.1.2 the use of the new Kerbal traits has corrected the problem with orphaned tourists clogging up the astronaut complex andd the need to destroy the vessel used in the mission to prevent that from happening. Now on contract failure any surviving crew and passengers can be recovered normally with whatever is left of your aircraft.    
 
 ### Flight Planning
 
@@ -63,5 +63,7 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 [<img src="https://i.imgur.com/gPbd2Ep.jpg" align="center">](https://i.imgur.com/gPbd2Ep.jpg)
 
 Click map for larger image
+
+In the patches folder you can fine the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
  
 Current for: v2.1.2
