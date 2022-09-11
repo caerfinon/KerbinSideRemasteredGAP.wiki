@@ -2,6 +2,14 @@
 
 ![TKA Logo](https://i.imgur.com/BlC0tp0.png) **Trans Kerbin Airlines *The sky is no longer the limit***
 
+## **Kerbal Traits**
+Starting with v2.1.2 the mod no longer uses Tourists as the main passengers for air craft missions. Three new kerbal traits have been implemented
+* Citizen - This trait replaces tourists and other personnel for all missions
+* Civil Servants - This trait is used in missions to represent government or agency staff 
+* Servicekerbals - This trait is used to represent kerbals in the Navy and other related services. Servicekerbals have the ability to use parachutes     
+
+The new Kerbal traits will not show up in the Astronaut Complex and they are either spawned in location or must be loaded on the launch site using the Contract Configurator popup GUI. 
+
 ## Airline Flight Missions
 There are 4 flight missions for each base. Each mission is assigned a flight number illustrated by the chart below
 
@@ -56,4 +64,4 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 Click map for larger image
  
-Current for: v2.1.1
+Current for: v2.1.2
