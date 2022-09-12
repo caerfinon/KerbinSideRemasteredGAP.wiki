@@ -66,6 +66,6 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 Click map for larger image
 
-In the patches folder you can fine the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
+In the patches folder you can find the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
  
 Current for: v2.1.2
