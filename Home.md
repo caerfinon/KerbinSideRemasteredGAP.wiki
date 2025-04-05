@@ -13,9 +13,7 @@ The new Kerbal traits will not show up in the Astronaut Complex and they are eit
 The new traits are used by all agencies in this contract pack
 
 ## Airline Flight Missions
-There are 4 flight missions for each base. Each mission is assigned a flight number illustrated by the chart below
-
-![Mission flight numbers](https://i.imgur.com/hsQRIjf.png)
+All flight missions for TKA have a flight number associated with them. Flight numbers begin at the number "1000" and increments for each airport present in the game. The last digit in the flight number indicates the type of flight it is.
 
 * Mission ending in a 0 = The initial test flight to the airport can be done once
 * Mission ending in a 1 = Flight service for 4-8 passengers depends on completion of mission 0.  Can be run multiple times
@@ -27,8 +25,6 @@ The first mission offered will be "Let's Start an Airline". It will only be acti
 New Bases are ordered by their distance to the KSC in Kms except for Top Secret Area 15 which is the last group of missions to be made available. 
 
 Missions with a flight number ending in 3 also require that the **Mk3 Passenger Module** be unlocked in the tech tree before they become active.
-
-As of Version 2.0.0, support has been added for the mod **KSC Extended**. If you have that mod installed then flight support to the TSC Launch Facility base will begin as the 23rd airport. 
 
 ### Trans Kerbin Airlines Contract Groups
 
@@ -66,6 +62,6 @@ The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets
 
 Click map for larger image
 
-In the patches folder you can find the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
+In the Config Replacements folder you can find the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
  
-Current for: v2.1.2
+Current for: v2.1.7
