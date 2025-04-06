@@ -27,7 +27,7 @@ A patrol mission can be performed by an aircraft or a surface vessel. The missio
 
 ## Transport Missions
 From time to time the Navy enlists civilian aircraft for the transport of 10-16 servicekerbals between bases. The Transport mission is a 4 stage flight. 
-* Stage 1 fly from the KSC with Navy passengers to the Navl HQ ad Meeda Naval Air Station
+* Stage 1 fly from the KSC with Navy passengers to the Naval HQ at Meeda Naval Air Station
 * Stage 2 fly from Meeda to one of the other Naval Air Stations selected at random
 * Stage 3 return to Meeda
 * Stage 4 return to the KSC  
