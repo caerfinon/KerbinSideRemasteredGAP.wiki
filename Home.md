@@ -58,10 +58,8 @@ All missions originate at the KSC and return there. If your plane does not have 
 
 The Airport Maps located in GameData/ContractPack/KerbinSideRemasteredGAP/Assets/Maps directory can help plotting out your course
 
-[<img src="https://i.imgur.com/gPbd2Ep.jpg" align="center">](https://i.imgur.com/gPbd2Ep.jpg)
-
-Click map for larger image
+<img src="https://i.imgur.com/UNEzzHL.jpg" align="center"><br>
 
 In the Config Replacements folder you can find the file CustomWaypoints.KSRGAP.cfg This can be imported into your Waypoint Manger to have waypoints for all the locations referenced in this mod. 
  
-Current for: v2.1.7
+Current for: v3.0.0
