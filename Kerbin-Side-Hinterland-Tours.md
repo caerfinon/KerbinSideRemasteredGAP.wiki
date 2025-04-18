@@ -34,4 +34,12 @@ This mission is designed for a small plane that is equally capable of landing on
 * You must have completed the Hinterland Adventure Tour mission 
 * The vessel you fly on this mission with must have wings
 
-Current for: v2.1.2
+## Off The Beaten Path
+
+This mission is designed for small plane for landing on runways and airstrips. Leave the KSC runway to pick up three passengers waiting at the terminal in another Airport. Then fly the passengers to a nearby remote airfield. When the trip is completed, return to the airport were you picked up the passengers and recover your vessel 
+
+### Mission requirements
+* You must have completed the Hinterland Adventure Tour mission 
+* You must have the mod KerbinSideGAPExtras installed for the contract to appear 
+
+Current for: v3.0.3
