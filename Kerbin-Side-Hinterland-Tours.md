@@ -36,7 +36,7 @@ This mission is designed for a small plane that is equally capable of landing on
 
 ## Off The Beaten Path
 
-This mission is designed for small plane for landing on runways and airstrips. Leave the KSC runway to pick up three passengers waiting at the terminal in another Airport. Then fly the passengers to a nearby remote airfield. When the trip is completed, return to the airport were you picked up the passengers and recover your vessel 
+This mission is designed for small plane for landing on runways and airstrips. Leave the KSC runway to pick up three passengers waiting at the terminal in another Airport. Then fly the passengers to a nearby remote airfield. The passengers will take two days exporing before wanting to go home. When their trip is completed, return to the airport were you picked up the passengers and recover your vessel. 
 
 ### Mission requirements
 * You must have completed the Hinterland Adventure Tour mission 
