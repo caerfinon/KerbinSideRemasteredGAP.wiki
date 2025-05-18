@@ -16,6 +16,9 @@ Once at the expedition site you need to wait for the research timer of 30 days (
 
 After collecting all of the missions findings, the KGO scientist needs to be transported back to the KSC and recovered to end the mission. The mission rewards mostly science.  
 
+## Science 
+The KGO is now offereing contracts for the collection of scientific data for Kerbin's biomes and unique locations for rare science. 
+
 ## Mountaineering
 * The mountaineering contracts become available after the initial camping mission is completed.
 * The first mountaineering mission will be at Mt. Kaytoo to the west of the KSC. After completing that mission, mountaineering missions will be randomly selected from 12 mountains over 6000 meters in height across Kerbin.
